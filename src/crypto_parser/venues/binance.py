@@ -6,6 +6,7 @@ recovered from a known-quote suffix list. Discovery uses the exchange's
 structured ``baseAsset``/``quoteAsset`` fields (authoritative) rather than
 re-parsing the concatenated symbol.
 """
+
 from __future__ import annotations
 
 import httpx
@@ -91,7 +92,9 @@ class BinanceDiscoverer(VenueDiscoverer):
                 if not base or quote not in config.spot_quotes:
                     continue
                 out.append(
-                    DiscoveredPair(self.venue, f"{base}/{quote}", "spot", base, quote, sym["symbol"])
+                    DiscoveredPair(
+                        self.venue, f"{base}/{quote}", "spot", base, quote, sym["symbol"]
+                    )
                 )
             except (KeyError, TypeError):
                 continue

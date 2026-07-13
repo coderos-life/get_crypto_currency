@@ -1,0 +1,5 @@
+{"result":{"list":[
+  {"symbol":"BTCUSDT","baseCoin":"BTC","quoteCoin":"USDT","status":"Trading","contractType":"LinearPerpetual"},
+  {"symbol":"ETHUSDT","baseCoin":"ETH","quoteCoin":"USDT","status":"Trading","contractType":"LinearPerpetual"},
+  {"symbol":"BTC-01AUG25","baseCoin":"BTC","quoteCoin":"USDT","status":"Trading","contractType":"LinearFutures"}
+]}}

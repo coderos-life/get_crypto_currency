@@ -3,6 +3,7 @@ import pathlib
 
 import httpx
 import respx
+
 from crypto_parser.instruments import default_registry
 from crypto_parser.venues.base import DiscoveryConfig
 from crypto_parser.venues.binance import (

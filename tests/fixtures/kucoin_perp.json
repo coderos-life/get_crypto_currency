@@ -1,0 +1,5 @@
+{"data":[
+  {"symbol":"XBTUSDTM","baseCurrency":"XBT","quoteCurrency":"USDT","status":"Open","isInverse":false},
+  {"symbol":"ETHUSDTM","baseCurrency":"ETH","quoteCurrency":"USDT","status":"Open","isInverse":false},
+  {"symbol":"XBTUSDM","baseCurrency":"XBT","quoteCurrency":"USD","status":"Open","isInverse":true}
+]}

@@ -1,0 +1,5 @@
+{"data":[
+  {"symbol":"BTCUSDT","baseCoin":"BTC","quoteCoin":"USDT","status":"online"},
+  {"symbol":"ETHUSDT","baseCoin":"ETH","quoteCoin":"USDT","status":"online"},
+  {"symbol":"OLDUSDT","baseCoin":"OLD","quoteCoin":"USDT","status":"offline"}
+]}

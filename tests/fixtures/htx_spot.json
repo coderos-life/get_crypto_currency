@@ -1,0 +1,5 @@
+{"data":[
+  {"base-currency":"btc","quote-currency":"usdt","symbol":"btcusdt","state":"online"},
+  {"base-currency":"eth","quote-currency":"usdt","symbol":"ethusdt","state":"online"},
+  {"base-currency":"old","quote-currency":"usdt","symbol":"oldusdt","state":"offline"}
+]}

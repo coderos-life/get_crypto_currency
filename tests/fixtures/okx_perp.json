@@ -1,0 +1,5 @@
+{"data":[
+  {"instId":"BTC-USDT-SWAP","settleCcy":"USDT","ctType":"linear","state":"live"},
+  {"instId":"ETH-USDT-SWAP","settleCcy":"USDT","ctType":"linear","state":"live"},
+  {"instId":"BTC-USD-SWAP","settleCcy":"BTC","ctType":"inverse","state":"live"}
+]}

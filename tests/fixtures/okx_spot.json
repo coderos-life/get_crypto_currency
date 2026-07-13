@@ -1,0 +1,5 @@
+{"data":[
+  {"instId":"BTC-USDT","baseCcy":"BTC","quoteCcy":"USDT","state":"live"},
+  {"instId":"ETH-USDT","baseCcy":"ETH","quoteCcy":"USDT","state":"live"},
+  {"instId":"XYZ-USDT","baseCcy":"XYZ","quoteCcy":"USDT","state":"suspend"}
+]}

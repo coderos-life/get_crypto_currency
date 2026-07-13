@@ -1,11 +1,16 @@
 import httpx
+
 from crypto_parser.venues.base import DiscoveredPair, DiscoveryConfig, VenueDiscoverer
 
 
 def test_discovered_pair_is_frozen():
     p = DiscoveredPair(
-        venue="binance", symbol="BTC/USDT", kind="spot",
-        base="BTC", quote="USDT", venue_symbol="BTCUSDT",
+        venue="binance",
+        symbol="BTC/USDT",
+        kind="spot",
+        base="BTC",
+        quote="USDT",
+        venue_symbol="BTCUSDT",
     )
     assert p.symbol == "BTC/USDT"
 

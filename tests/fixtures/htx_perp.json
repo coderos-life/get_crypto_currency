@@ -1,0 +1,5 @@
+{"data":[
+  {"contract_code":"BTC-USDT","contract_status":1,"contract_type":"swap"},
+  {"contract_code":"ETH-USDT","contract_status":1,"contract_type":"swap"},
+  {"contract_code":"BTC-USDT-240927","contract_status":1,"contract_type":"this_week"}
+]}

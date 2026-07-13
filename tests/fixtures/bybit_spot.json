@@ -1,0 +1,5 @@
+{"result":{"list":[
+  {"symbol":"BTCUSDT","baseCoin":"BTC","quoteCoin":"USDT","status":"Trading"},
+  {"symbol":"ETHUSDT","baseCoin":"ETH","quoteCoin":"USDT","status":"Trading"},
+  {"symbol":"XRPUSDT","baseCoin":"XRP","quoteCoin":"USDT","status":"Closed"}
+]}}

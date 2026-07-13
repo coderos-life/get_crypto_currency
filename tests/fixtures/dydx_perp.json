@@ -1,0 +1,7 @@
+{
+  "markets": {
+    "BTC-USD": {"ticker": "BTC-USD", "status": "ACTIVE"},
+    "ETH-USD": {"ticker": "ETH-USD", "status": "ACTIVE"},
+    "OLD-USD": {"ticker": "OLD-USD", "status": "FINAL_SETTLEMENT"}
+  }
+}

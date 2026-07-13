@@ -1,4 +1,5 @@
 """Shared discovery types + the VenueDiscoverer abstract base."""
+
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
@@ -12,11 +13,11 @@ class DiscoveredPair:
     """One tradable pair, normalized. ``venue`` is the bare exchange id."""
 
     venue: str
-    symbol: str          # canonical: "BTC/USDT" | "BTC-PERP"
-    kind: str            # "spot" | "perp"
+    symbol: str  # canonical: "BTC/USDT" | "BTC-PERP"
+    kind: str  # "spot" | "perp"
     base: str
-    quote: str | None    # None for perp
-    venue_symbol: str    # native, e.g. "BTCUSDT"
+    quote: str | None  # None for perp
+    venue_symbol: str  # native, e.g. "BTCUSDT"
 
 
 @dataclass(frozen=True, slots=True)
