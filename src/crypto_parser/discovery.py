@@ -3,12 +3,13 @@
 Best-effort: one venue raising never fails the others. Each venue's outcome is
 recorded in ``per_venue`` as ok/error.
 """
+
 from __future__ import annotations
 
 import asyncio
 import logging
 from collections.abc import Sequence
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import httpx
 
@@ -22,11 +23,11 @@ async def collect_snapshot(
     discoverers: Sequence[VenueDiscoverer],
     config: DiscoveryConfig,
     *,
-    timeout: float,
+    timeout: float,  # noqa: ASYNC109 — forwarded to httpx.Timeout, not an asyncio deadline
     connect_timeout: float = 10.0,
 ) -> Snapshot:
     """Run every discoverer concurrently and build a Snapshot."""
-    now = datetime.now(timezone.utc)
+    now = datetime.now(UTC)
     timeouts = httpx.Timeout(timeout, connect=connect_timeout)
     async with httpx.AsyncClient(timeout=timeouts, follow_redirects=True) as client:
         results = await asyncio.gather(

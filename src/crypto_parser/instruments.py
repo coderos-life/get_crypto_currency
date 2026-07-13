@@ -6,6 +6,7 @@ Canonical forms:
 
 Ported from ultra_trading_terminal ``uta_market_data.instruments``.
 """
+
 from __future__ import annotations
 
 import re
@@ -100,9 +101,7 @@ class VenueRegistry:
         from_canonical: _Translator,
     ) -> None:
         """Register translators for a venue."""
-        self._entries[venue] = _VenueEntry(
-            to_canonical=to_canonical, from_canonical=from_canonical
-        )
+        self._entries[venue] = _VenueEntry(to_canonical=to_canonical, from_canonical=from_canonical)
 
     def canonical(self, venue: str, venue_symbol: str) -> str:
         """Translate a venue symbol to canonical form.

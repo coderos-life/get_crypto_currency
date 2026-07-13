@@ -1,4 +1,5 @@
 import pytest
+
 from crypto_parser.core.errors import InvalidInstrumentError
 from crypto_parser.instruments import (
     Instrument,

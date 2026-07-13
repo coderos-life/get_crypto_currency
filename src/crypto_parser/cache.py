@@ -4,6 +4,7 @@ The snapshot is swapped atomically after each refresh. When a venue errors on a
 refresh, its previously-good pairs are retained (stale-but-served) and its
 status is marked ``error`` so consumers can see the staleness via /v1/venues.
 """
+
 from __future__ import annotations
 
 import asyncio
@@ -21,7 +22,7 @@ log = logging.getLogger(__name__)
 class VenueStatus:
     """Per-venue outcome of the latest refresh."""
 
-    state: str            # "ok" | "error"
+    state: str  # "ok" | "error"
     count: int
     last_updated: datetime | None
     error: str | None

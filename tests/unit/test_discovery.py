@@ -21,5 +21,7 @@ class Boom(VenueDiscoverer):
 async def test_collect_is_best_effort():
     snap = await collect_snapshot([Ok(), Boom()], CFG, timeout=5.0)
     assert snap.per_venue["ok"].state == "ok" and snap.per_venue["ok"].count == 1
-    assert snap.per_venue["boom"].state == "error" and "nope" in snap.per_venue["boom"].error
+    boom = snap.per_venue["boom"]
+    assert boom.state == "error"
+    assert boom.error is not None and "nope" in boom.error
     assert len(snap.pairs) == 1

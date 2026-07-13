@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from crypto_parser.cache import PairCache, Snapshot, VenueStatus
 from crypto_parser.venues.base import DiscoveredPair
@@ -9,7 +9,7 @@ def _pair(v="binance", s="BTC/USDT"):
 
 
 def _now():
-    return datetime.now(timezone.utc)
+    return datetime.now(UTC)
 
 
 def test_get_empty_is_none():
@@ -34,7 +34,9 @@ async def test_refresh_collects_and_swaps():
         return Snapshot(pairs=(_pair(),), per_venue={}, generated_at=_now())
 
     await c.refresh(collect=fake_collect)
-    assert c.get() is not None and len(c.get().pairs) == 1
+    snap = c.get()
+    assert snap is not None
+    assert len(snap.pairs) == 1
 
 
 async def test_refresh_retains_stale_on_venue_error():
@@ -55,5 +57,6 @@ async def test_refresh_retains_stale_on_venue_error():
 
     await c.refresh(collect=collect_with_error)
     got = c.get()
+    assert got is not None
     assert any(p.venue == "binance" for p in got.pairs)
     assert got.per_venue["binance"].state == "error"

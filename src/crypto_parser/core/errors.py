@@ -1,4 +1,5 @@
 """Domain error hierarchy."""
+
 from __future__ import annotations
 
 

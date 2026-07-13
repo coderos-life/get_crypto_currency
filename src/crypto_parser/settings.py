@@ -1,4 +1,5 @@
 """Runtime configuration via environment / .env (pydantic-settings)."""
+
 from __future__ import annotations
 
 from pydantic import Field
@@ -24,9 +25,7 @@ class Settings(BaseSettings):
     spot_quotes: str = Field(default="USDT", alias="SPOT_QUOTES")
     cache_ttl_seconds: int = Field(default=900, alias="CACHE_TTL_SECONDS")
     http_timeout_seconds: float = Field(default=15.0, alias="HTTP_TIMEOUT_SECONDS")
-    http_connect_timeout_seconds: float = Field(
-        default=10.0, alias="HTTP_CONNECT_TIMEOUT_SECONDS"
-    )
+    http_connect_timeout_seconds: float = Field(default=10.0, alias="HTTP_CONNECT_TIMEOUT_SECONDS")
     allow_manual_refresh: bool = Field(default=False, alias="ALLOW_MANUAL_REFRESH")
     log_level: str = Field(default="INFO", alias="LOG_LEVEL")
 
