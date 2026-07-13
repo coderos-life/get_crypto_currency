@@ -1,0 +1,14 @@
+.git
+.venv
+tests
+docs
+*.md
+.env
+.env.local
+__pycache__
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.pyright
+htmlcov
+.coverage
